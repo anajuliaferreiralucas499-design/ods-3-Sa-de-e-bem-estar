@@ -177,7 +177,7 @@
           <h3>1. Qual é o principal tema da ODS 3?</h3>
           <ul class="quiz-opcoes">
             <li>A) Educação e Escolas</li>
-            <li class="opcao-certa">B) Saúde e Bem-Estar (Correto!)</li>
+            <li class="opcao-certa">B) Saúde e Bem-Estar </li>
             <li>C) Tecnologia e Inovação</li>
             <li>D) Trânsito Seguro</li>
           </ul>
@@ -187,7 +187,7 @@
         <div class="quiz-card">
           <h3>2. Manter a vacinação em dia ajuda a comunidade?</h3>
           <ul class="quiz-opcoes">
-            <li class="opcao-certa">A) Sim, protege a si mesmo e evita o retorno de doenças (Correto!)</li>
+            <li class="opcao-certa">A) Sim, protege a si mesmo e evita o retorno de doenças </li>
             <li>B) Não, a vacina não serve para nada</li>
             <li>C) Apenas se a pessoa estiver doente</li>
             <li>D) Só funciona em animais</li>
@@ -199,15 +199,55 @@
           <h3>3. O saneamento básico é importante para quê?</h3>
           <ul class="quiz-opcoes">
             <li>A) Para poluir o meio ambiente</li>
-            <li class="opcao-certa">B) Para evitar doenças e cuidar da saúde pública (Correto!)</li>
+            <li class="opcao-certa">B) Para evitar doenças e cuidar da saúde pública </li>
             <li>C) Para gastar mais recursos</li>
             <li>D) Não tem utilidade nenhuma</li>
           </ul>
         </div>
       </div>
     </section>
-     
 
+  
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio ODS 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Aqui fica todo o conteúdo do seu site (o seu quiz, divs, etc) -->
+    <div class="bloco-quiz">
+        ...
+    </div>
+
+    <!-- O SCRIPT DEVE FICAR AQUI EMBAIXO, BEM NO FINAL DO HTML -->
+    <script>
+      const opcoes = document.querySelectorAll('.quiz-opcoes li');
+
+      opcoes.forEach(opcao => {
+        opcao.addEventListener('click', function() {
+          const listaPai = this.parentElement;
+          const todasOpcoesDaPergunta = listaPai.querySelectorAll('li');
+
+          todasOpcoesDaPergunta.forEach(item => {
+            item.style.pointerEvents = 'none';
+          });
+
+          if (this.classList.contains('opcao-certa')) {
+            this.classList.add('correto');
+          } else {
+            this.classList.add('errado');
+            const certa = listaPai.querySelector('.opcao-certa');
+            if (certa) certa.classList.add('correto');
+          }
+        });
+      });
+    </script>
+
+</body>
+</html>
 
 
 

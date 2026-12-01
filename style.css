@@ -654,9 +654,9 @@ body {
 .bloco-quiz {
   margin-top: 50px;
   background-color: #ffffff;
-  padding: 45px 30px;
+  padding: 45px 38px;
   border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
   text-align: center;
 }
 
@@ -694,17 +694,27 @@ body {
 .quiz-opcoes li {
   background-color: white;
   border: 2px solid #d4ebd4;
-  padding: 10px 14px;
+  padding: 12px 14px;
   border-radius: 8px;
   font-size: 0.95rem;
   color: #555555;
   font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s;
 }
 
-/* Destaca automaticamente a resposta certa de forma elegante */
-.quiz-opcoes li.opcao-certa {
-  background-color: #d4edda;
-  border-color: #28a745;
-  color: #155724;
+/* Destaca automaticamente a resposta certa */
+.quiz-opcoes li.correto {
+  background-color: #d4edda !important;
+  border-color: #28a745 !important;
+  color: #155724 !important;
+  font-weight: 600;
+}
+
+/* Destaca a opção errada caso o usuário clique na incorreta */
+.quiz-opcoes li.errado {
+  background-color: #f8d7da !important;
+  border-color: #dc3545 !important;
+  color: #721c24 !important;
   font-weight: 600;
 }
