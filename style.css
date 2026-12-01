@@ -718,3 +718,121 @@ body {
   color: #721c24 !important;
   font-weight: 600;
 }
+
+/* QR CODE DISCRETO */
+.qr-discreto {
+  text-align: center;
+  margin: 40px auto 0 auto;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.qr-discreto:hover {
+  opacity: 1;
+}
+
+.qr-discreto img {
+  width: 90px;
+  height: 90px;
+  display: block;
+  margin: 0 auto;
+}
+
+.qr-discreto p {
+  font-size: 0.75rem;
+  color: #666666;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Principal causa do espaço em branco: margem de 100px em todos os lados */
+  #ods {
+    margin: 0;
+  }
+
+  .cabecalho {
+    padding: 30px 15px;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.8rem;
+  }
+
+  .cabecalho p {
+    font-size: 1rem;
+  }
+
+  .container {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  /* Card com imagem e texto: um embaixo do outro */
+  .card-principal {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .imagem-ods {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  /* Grids em uma coluna, sem estourar a largura da tela */
+  .grid-metas,
+  .grid-metas-13,
+  .quiz-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Seções com menos espaço interno */
+  .secao-metas-detalhadas,
+  .secao-pratica,
+  .secao-conclusao,
+  .bloco-quiz {
+    margin-top: 30px;
+    padding: 25px 15px;
+  }
+
+  .secao-metas-detalhadas h2,
+  .secao-pratica h2,
+  .secao-conclusao h2 {
+    font-size: 1.6rem;
+  }
+
+  .item-pratica {
+    padding: 20px;
+  }
+
+  /* Texto justificado abre buracos em telas estreitas */
+  .item-pratica p,
+  .secao-conclusao p {
+    text-align: left;
+  }
+
+  /* Evita o corte e o espaço vazio em volta do vídeo */
+  .container-video {
+    aspect-ratio: auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  .video-wrapper {
+    max-width: 100%;
+  }
+
+  .texto-encerramento {
+    padding: 0 15px;
+  }
+
+  .bloco-rodape {
+    padding: 25px 15px;
+  }
+}
